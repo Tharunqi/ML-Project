@@ -8,8 +8,6 @@ An interactive Streamlit dashboard and notebook project for estimating New York 
 - `notebooks/` — data preparation, EDA, Decision Tree, Random Forest, and boosting experiments.
 - `python code/` — exported Python versions of model workflows.
 - `dt_results/`, `random_forest_results/`, `boosting_results/` — saved figures, tables, predictions, run settings, summaries, and the smaller estimators used by the app. Large ZIP archives and the Random Forest estimator are not included.
-- `classwise_test_metrics.csv` — held-out XGBoost metrics by property class.
-- `ML.pdf`, `Topic7.pdf` — course rubric and project brief.
 
 The dataset contains annualized NYC sales records joined to PLUTO attributes using BBL. The main benchmark uses sales from 2016–2022 for training, 2023 for validation, and 2024–2025 for final testing. Sales below $1,000 are excluded from the modeling sample. See the notebooks and saved result tables for the full methodology and limitations.
 
