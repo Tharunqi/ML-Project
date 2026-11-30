@@ -1,0 +1,4 @@
+Model,Fitted trees,Total tree nodes,Mean nodes per tree
+XGBoost,363,340433,937.8319559228651
+AdaBoost,9,4353,483.6666666666667
+Gradient Boosting,600,16614,27.69

@@ -1,0 +1,5 @@
+Group,Count,Features
+Geography and districts,11,"borough_sales, zip_code, community_board, council_district, schooldist, policeprct, healtharea, sanitdistrict, healthcenterdistrict, property_lat, property_lon"
+Size and capacity,24,"residential_units, commercial_units, total_units, gross_square_feet, easements, lotarea, bldgarea, comarea, resarea, officearea, retailarea, garagearea, strgearea, factryarea, otherarea, numbldgs, numfloors, unitsres, unitstotal, lotfront, lotdepth, bldgfront, bldgdepth, residential_area_ratio"
+Age and time,6,"year_built, yearbuilt, yearalter1, yearalter2, sale_year, building_age"
+Zoning and property classification,12,"tax_class_at_time_of_sale, landuse, areasource, proxcode, lottype, bsmtcode, builtfar, residfar, commfar, facilfar, affresfar, mnffar"

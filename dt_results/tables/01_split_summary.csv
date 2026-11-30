@@ -1,0 +1,4 @@
+Split,Rows before filter,"Removed (< $1,000)",Rows used
+Train (2016-2022),396778,7638,389140
+Validation (2023),48575,1296,47279
+Test (2024-2025),100350,2800,97550

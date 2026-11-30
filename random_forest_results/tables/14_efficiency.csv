@@ -1,0 +1,2 @@
+Model,Full-train fit (s),"Predict 5,000 rows (s)",Inference (ms / row),Serialized size (MB)
+Random Forest,1379.054681664,0.6398962339999343,0.12797924679998687,481.91108798980713

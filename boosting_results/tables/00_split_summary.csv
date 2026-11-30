@@ -1,0 +1,4 @@
+Split,Rows before filter,"Removed (< $1,000)",Rows used,Median price ($)
+Train (2016-2022),396778,7638,389140,700000.0
+Validation (2023),48575,1296,47279,803399.0
+Test (2024-2025),100350,2800,97550,850000.0

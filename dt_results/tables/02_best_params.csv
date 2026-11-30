@@ -1,0 +1,2 @@
+min_samples_split,min_samples_leaf,max_features,max_depth
+100,20,0.7,18
